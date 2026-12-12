@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-voicefinder",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n community node for Voicefinder: realistic AI text to speech with the Voyager 1 model (800+ voices, 68 languages).",
   "keywords": [
     "n8n-community-node-package",
